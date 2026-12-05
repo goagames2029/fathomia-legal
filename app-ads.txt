@@ -1,0 +1,6 @@
+# Archivo app-ads.txt para Google AdMob
+# IMPORTANTE: AdMob rastrea este archivo en la RAÍZ del dominio web configurado
+# en tu ficha de Play Console (por ejemplo https://goagames2029.github.io/app-ads.txt).
+# Cuando tengas tu ID de editor real de AdMob (pub-XXXXXXXXXXXXXXXX),
+# descomenta la línea de abajo reemplazando los ceros:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
