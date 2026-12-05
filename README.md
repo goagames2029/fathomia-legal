@@ -1,6 +1,6 @@
 # Fathomia — Sitio Legal y Ficha Pública
 
-Repositorio público estático para alojar la documentación pública de **Fathomia** (`com.fathomia.game`) sin exponer el código fuente privado del juego.
+Repositorio público estático para alojar la documentación pública de **Fathomia** (`io.github.goagames.fathomia`) sin exponer el código fuente privado del juego.
 
 ## Contenido
 - `index.html` — Portada de presentación de Fathomia.
